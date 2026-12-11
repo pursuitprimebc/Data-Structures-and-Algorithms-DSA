@@ -5,7 +5,7 @@ else:
     print("YES")
     set1 = []
     set2 = []
-   
+
     if n % 4 == 3:
         set1.extend([1, 2])
         set2.append(3)
@@ -20,3 +20,4 @@ else:
     print(*set1)
     print(len(set2))
     print(*set2)
+    # checking
